@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- إعدادات الترميز والتوافق مع الشاشات -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>Slider Carousel using HTML CSS & JavaScript</title>
+
+    <!-- ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الحاوية الرئيسية للـ Carousel -->
+<div class="carousel">
+
+    <!-- عنصر سلايد واحد -->
+    <div class="item">
+        <!-- خلفية السلايد -->
+        <div class="bg"></div>
+
+        <!-- صندوق المعلومات (العنوان + الوصف + الزر) -->
+        <div class="info-box">
+            <div class="info-slider">
+                <!-- محتوى النص المرتبط بترتيب السلايد -->
+                <div class="info-item" style="--i:0;">
+                    <h2>Stormrunner</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Vero corrupti, odio unde, dignissimos totam exercitationem.
+                    </p>
+                    <!-- زر عرض المزيد -->
+                    <a href="#" class="btn">View more</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- صندوق الصورة -->
+        <div class="img-box">
+            <div class="img-slider">
+                <!-- صورة السلايد -->
+                <div class="img-item" style="--i:0;">
+                    <img src="img01.jpg" alt="Stormrunner">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السلايد الثاني -->
+    <div class="item">
+        <div class="bg"></div>
+        <div class="info-box">
+            <div class="info-slider">
+                <div class="info-item" style="--i:1;">
+                    <h2>Dropsight</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Vero corrupti, odio unde, dignissimos totam exercitationem.
+                    </p>
+                    <a href="#" class="btn">View more</a>
+                </div>
+            </div>
+        </div>
+        <div class="img-box">
+            <div class="img-slider">
+                <div class="img-item" style="--i:1;">
+                    <img src="img02.jpg" alt="Dropsight">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السلايد الثالث -->
+    <div class="item">
+        <div class="bg"></div>
+        <div class="info-box">
+            <div class="info-slider">
+                <div class="info-item" style="--i:2;">
+                    <h2>Rio</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Vero corrupti, odio unde, dignissimos totam exercitationem.
+                    </p>
+                    <a href="#" class="btn">View more</a>
+                </div>
+            </div>
+        </div>
+        <div class="img-box">
+            <div class="img-slider">
+                <div class="img-item" style="--i:2;">
+                    <img src="img03.jpg" alt="Rio">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السلايد الرابع -->
+    <div class="item">
+        <div class="bg"></div>
+        <div class="info-box">
+            <div class="info-slider">
+                <div class="info-item" style="--i:3;">
+                    <h2>Sunblast</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Vero corrupti, odio unde, dignissimos totam exercitationem.
+                    </p>
+                    <a href="#" class="btn">View more</a>
+                </div>
+            </div>
+        </div>
+        <div class="img-box">
+            <div class="img-slider">
+                <div class="img-item" style="--i:3;">
+                    <img src="img04.jpg" alt="Sunblast">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السلايد الخامس -->
+    <div class="item">
+        <div class="bg"></div>
+        <div class="info-box">
+            <div class="info-slider">
+                <div class="info-item" style="--i:4;">
+                    <h2>Breakclash</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Vero corrupti, odio unde, dignissimos totam exercitationem.
+                    </p>
+                    <a href="#" class="btn">View more</a>
+                </div>
+            </div>
+        </div>
+        <div class="img-box">
+            <div class="img-slider">
+                <div class="img-item" style="--i:4;">
+                    <img src="img05.jpg" alt="Breakclash">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- صور مصغرة (Thumbnails) للتنقل بين السلايدات -->
+    <ul class="thumb">
+        <li><img src="img01.jpg" alt=""></li>
+        <li><img src="img02.jpg" alt=""></li>
+        <li><img src="img03.jpg" alt=""></li>
+        <li><img src="img04.jpg" alt=""></li>
+        <li><img src="img05.jpg" alt=""></li>
+    </ul>
+
+</div>
+
+<!-- ملف JavaScript المسؤول عن حركة السلايدر -->
+<script src="script.js"></script>
+
+</body>
+</html>

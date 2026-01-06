@@ -1,0 +1,151 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* الحاوية الرئيسية */
+.carousel {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(135deg, #0a6d92, #1180ab);
+    overflow: hidden;
+}
+
+/* عنصر السلايدر */
+.item {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* صندوق النص */
+.item .info-box {
+    position: absolute;
+    left: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+/* حركة النص */
+.info-slider {
+    height: 100%;
+    transition: transform 0.7s ease-in-out;
+}
+
+.info-item {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+}
+
+/* النصوص */
+.info-item h2 {
+    font-size: 42px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.info-item p {
+    font-size: 15px;
+    margin: 18px 0 25px;
+    opacity: 0.9;
+}
+
+/* زر */
+.info-item .btn {
+    width: 190px;
+    height: 50px;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    background: transparent;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.info-item .btn:hover {
+    background: #fff;
+    color: #1180ab;
+}
+
+/* صندوق الصورة */
+.item .img-box {
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 600px;
+    height: 500px;
+    z-index: 1;
+}
+
+/* حركة الصور */
+.img-solider {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+.img-item {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* الصورة نفسها */
+.img-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4));
+    pointer-events: none;
+}
+
+/* الصور المصغرة */
+.thumb {
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    transform: translateY(-50%);
+    list-style: none;
+    z-index: 3;
+}
+
+.thumb li {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 18px 0;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.4);
+    transition: 0.3s;
+}
+
+.thumb li:hover {
+    transform: scale(1.1);
+    border-color: #fff;
+}
+
+.thumb li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
